@@ -8,7 +8,7 @@ WebDevCollaborationProject adalah proyek kolaborasi yang menggunakan Git, GitLab
 
 1. **Clone Repository:**
    ```bash
-   git clone https://github.com/analativach24/WebDevCollaborationProject.git
+   git clone https://github.com/username/repository-name.git
 2. **Masuk ke direktori proyek:**
    ```bash
    cd WebDevCollaborationProject
