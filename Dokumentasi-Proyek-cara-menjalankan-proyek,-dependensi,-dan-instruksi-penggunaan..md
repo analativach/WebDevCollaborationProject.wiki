@@ -35,5 +35,8 @@ Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proy
    ```bash
    git checkout -b fitur-baru
 Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
+2. **Dependensi Project:** Daftar library atau framework yang dibutuhkan untuk menjalankan proyek.
+3. **Instruksi Penggunaan:** Petunjuk tambahan untuk penggunaan atau pengembangan proyek, termasuk bagaimana cara berkolaborasi atau menambah fitur.
+
 
 
