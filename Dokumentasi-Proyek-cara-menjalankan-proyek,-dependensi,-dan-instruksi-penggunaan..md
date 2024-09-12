@@ -22,7 +22,7 @@ WebDevCollaborationProject adalah proyek kolaborasi yang menggunakan Git, GitLab
    npm start
 Setelah itu, Anda bisa mengakses proyek di browser dengan membuka http://localhost:3000.
 
-##3. Dependensi Proyek
+## 3. Dependensi Proyek
 Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
 * Node.js: Digunakan untuk menjalankan JavaScript di server.
 * Express.js: Framework web minimalis untuk Node.js.
@@ -30,7 +30,7 @@ Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
 * Mongoose: Digunakan untuk berinteraksi dengan MongoDB sebagai database.
 * Axios: Untuk melakukan request HTTP dari front-end ke back-end.
 
-##4. Instruksi Penggunaan
+## 4. Instruksi Penggunaan
 Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proyek ini:
 * Menambah Fitur Baru: Buat branch baru dari cabang main: ```git checkout -b fitur-baru 
 * Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
