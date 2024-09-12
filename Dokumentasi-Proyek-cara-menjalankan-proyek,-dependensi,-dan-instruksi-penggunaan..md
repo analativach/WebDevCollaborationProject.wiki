@@ -20,7 +20,7 @@ WebDevCollaborationProject adalah proyek kolaborasi yang menggunakan Git, GitLab
 4. **Jalankan proyek:**
    ```bash
    npm start
-   Setelah itu, Anda bisa mengakses proyek di browser dengan membuka http://localhost:3000.
+Setelah itu, Anda bisa mengakses proyek di browser dengan membuka http://localhost:3000.
 
 ##3. Dependensi Proyek
 Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
