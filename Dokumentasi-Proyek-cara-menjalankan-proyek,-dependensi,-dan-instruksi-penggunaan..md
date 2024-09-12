@@ -24,11 +24,11 @@ Setelah itu, Anda bisa mengakses proyek di browser dengan membuka http://localho
 
 ## 3. Dependensi Proyek
 Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
-* ```bash Node.js: Digunakan untuk menjalankan JavaScript di server.
-* ```bash Express.js: Framework web minimalis untuk Node.js.
-* ```bash React.js: Library untuk membangun antarmuka pengguna.
-* ```bash Mongoose: Digunakan untuk berinteraksi dengan MongoDB sebagai database.
-* ```bash Axios: Untuk melakukan request HTTP dari front-end ke back-end.
+```bash Node.js: Digunakan untuk menjalankan JavaScript di server.
+```bash Express.js: Framework web minimalis untuk Node.js.
+```bash React.js: Library untuk membangun antarmuka pengguna.
+```bash Mongoose: Digunakan untuk berinteraksi dengan MongoDB sebagai database.
+```bash Axios: Untuk melakukan request HTTP dari front-end ke back-end.
 
 ## 4. Instruksi Penggunaan
 Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proyek ini:
