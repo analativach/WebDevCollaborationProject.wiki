@@ -24,15 +24,16 @@ Setelah itu, Anda bisa mengakses proyek di browser dengan membuka http://localho
 
 ## 3. Dependensi Proyek
 Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
-* Node.js: Digunakan untuk menjalankan JavaScript di server.
-* Express.js: Framework web minimalis untuk Node.js.
-* React.js: Library untuk membangun antarmuka pengguna.
-* Mongoose: Digunakan untuk berinteraksi dengan MongoDB sebagai database.
-* Axios: Untuk melakukan request HTTP dari front-end ke back-end.
+* ```Node.js: Digunakan untuk menjalankan JavaScript di server.
+* ```Express.js: Framework web minimalis untuk Node.js.
+* ```React.js: Library untuk membangun antarmuka pengguna.
+* ```Mongoose: Digunakan untuk berinteraksi dengan MongoDB sebagai database.
+* ```Axios: Untuk melakukan request HTTP dari front-end ke back-end.
 
 ## 4. Instruksi Penggunaan
 Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proyek ini:
-* Menambah Fitur Baru: Buat branch baru dari cabang main: ```git checkout -b fitur-baru 
+* Menambah Fitur Baru: Buat branch baru dari cabang main: 
+```git checkout -b fitur-baru 
 * Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
 * Mengelola Issue: Buka halaman Issues pada GitHub untuk melaporkan bug atau fitur yang diinginkan. Setiap issue dapat diberikan label untuk mengidentifikasi prioritasnya.
 * Continuous Integration (CI): Proyek ini menggunakan GitHub Actions untuk menjalankan tes otomatis pada setiap commit atau pull request.
