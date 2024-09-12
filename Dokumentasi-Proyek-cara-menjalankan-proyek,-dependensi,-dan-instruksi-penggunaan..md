@@ -6,8 +6,6 @@ WebDevCollaborationProject adalah proyek kolaborasi yang menggunakan Git, GitLab
 
 ## 2. Cara Menjalankan Proyek
 
-### a. Persiapan Lingkungan
-
 1. **Clone Repository:**
    ```bash
    git clone https://github.com/analativach24/WebDevCollaborationProject.git
@@ -32,11 +30,10 @@ Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
 
 ## 4. Instruksi Penggunaan
 Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proyek ini:
-1. **Menambah Fitur Baru**: Buat branch baru dari cabang main:
+1. **Menambah Fitur Baru:** Buat branch baru dari cabang main:
 ```bash
 git checkout -b fitur-baru
 Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
-2. **Mengelola Issue**: Buka halaman Issues pada GitHub untuk melaporkan bug atau fitur yang diinginkan. Setiap issue dapat diberikan label untuk mengidentifikasi prioritasnya.
-
-3. **Continuous Integration (CI)**: Proyek ini menggunakan GitHub Actions untuk menjalankan tes otomatis pada setiap commit atau pull request.
+2. **Mengelola Issue:** Buka halaman Issues pada GitHub untuk melaporkan bug atau fitur yang diinginkan. Setiap issue dapat diberikan label untuk mengidentifikasi prioritasnya.
+3. **Continuous Integration (CI):** Proyek ini menggunakan GitHub Actions untuk menjalankan tes otomatis pada setiap commit atau pull request.
 
