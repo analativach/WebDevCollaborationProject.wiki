@@ -13,7 +13,7 @@ WebDevCollaborationProject adalah proyek kolaborasi yang menggunakan Git, GitLab
    git clone https://github.com/analativach24/WebDevCollaborationProject.git
 2. **Masuk ke direktori proyek:**
    ```bash
-  cd WebDevCollaborationProject
+   cd WebDevCollaborationProject
 3. **Install dependencies:** Pastikan Node.js telah terinstal di komputer Anda. Jalankan perintah berikut untuk menginstal dependencies proyek:
    ```bash
    npm install
