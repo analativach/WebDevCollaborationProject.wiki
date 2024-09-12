@@ -34,6 +34,5 @@ Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proy
 ```bash
 git checkout -b fitur-baru
 Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
-2. **Mengelola Issue:** Buka halaman Issues pada GitHub untuk melaporkan bug atau fitur yang diinginkan. Setiap issue dapat diberikan label untuk mengidentifikasi prioritasnya.
-3. **Continuous Integration (CI):** Proyek ini menggunakan GitHub Actions untuk menjalankan tes otomatis pada setiap commit atau pull request.
+
 
