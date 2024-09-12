@@ -16,7 +16,7 @@ Gabungkan perubahan dari upstream ke branch lokal Anda. Jika ada konflik, Anda p
 5. Push Perubahan ke Fork
 Setelah berhasil melakukan merge, push perubahan ke repositori fork Anda untuk memastikan bahwa fork Anda terbaru.
 
-berikut adalah contoh kode lengkapnya
+### Berikut adalah contoh kode lengkapnya
 1. Tambahkan remote upstream
 git remote add upstream https://github.com/analativach/WebDevCollaborationProject.git
 
