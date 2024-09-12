@@ -18,17 +18,17 @@ Setelah berhasil melakukan merge, push perubahan ke repositori fork Anda untuk m
 
 ### Berikut adalah contoh kode lengkapnya
 1. Tambahkan remote upstream
-git remote add upstream https://github.com/analativach/WebDevCollaborationProject.git
+`git remote add upstream https://github.com/analativach/WebDevCollaborationProject.git`
 
 2. Fetch perubahan dari remote upstream
-git fetch upstream
+`git fetch upstream`
 
 3. Beralih ke branch utama lokal
-git checkout main
+`git checkout main`
 
 4. Gabungkan perubahan dari upstream/main ke branch lokal main
-git merge upstream/main
+`git merge upstream/main`
 
 5. Push perubahan ke repositori fork Anda
-git push origin main
+`git push origin main`
 
