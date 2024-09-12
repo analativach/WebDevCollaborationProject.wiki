@@ -30,9 +30,10 @@ Proyek ini menggunakan beberapa dependensi utama untuk pengembangan:
 
 ## 4. Instruksi Penggunaan
 Berikut adalah beberapa instruksi dasar untuk menggunakan dan mengembangkan proyek ini:
-1. **Menambah Fitur Baru:** Buat branch baru dari cabang main:
-```bash
-git checkout -b fitur-baru
+
+1. **Menambahkan Fitur Baru:** buat branch baru dari cabang main:
+   ```bash
+   git checkout -b fitur-baru
 Setelah fitur dikembangkan, lakukan commit dan push perubahan ke remote repository, lalu buat pull request.
 
 
